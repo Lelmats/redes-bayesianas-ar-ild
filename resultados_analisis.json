@@ -1,0 +1,1265 @@
+{
+  "arcos_consenso": [
+    {
+      "origen": "TratPrevio",
+      "destino": "DiagPrevio",
+      "fuerza": 1.0,
+      "direccion": 1.0,
+      "whitelist": false
+    },
+    {
+      "origen": "bronquiectasias",
+      "destino": "panal",
+      "fuerza": 1.0,
+      "direccion": 1.0,
+      "whitelist": true
+    },
+    {
+      "origen": "reticular basal",
+      "destino": "panal",
+      "fuerza": 1.0,
+      "direccion": 1.0,
+      "whitelist": true
+    },
+    {
+      "origen": "Ag aviario",
+      "destino": "TratPrevio",
+      "fuerza": 0.995,
+      "direccion": 0.8241206030150754,
+      "whitelist": false
+    },
+    {
+      "origen": "Ag aviario",
+      "destino": "aves",
+      "fuerza": 0.995,
+      "direccion": 1.0,
+      "whitelist": false
+    },
+    {
+      "origen": "DiagPrevio",
+      "destino": "Grupo_Severidad",
+      "fuerza": 0.995,
+      "direccion": 1.0,
+      "whitelist": false
+    },
+    {
+      "origen": "Ag aviario",
+      "destino": "HumoL",
+      "fuerza": 0.97,
+      "direccion": 1.0,
+      "whitelist": false
+    },
+    {
+      "origen": "TratPrevio",
+      "destino": "aves",
+      "fuerza": 0.935,
+      "direccion": 1.0,
+      "whitelist": false
+    },
+    {
+      "origen": "BIOPSIA P",
+      "destino": "DerrameP",
+      "fuerza": 0.79,
+      "direccion": 0.8670886075949367,
+      "whitelist": false
+    },
+    {
+      "origen": "enfisema",
+      "destino": "BIOPSIA P",
+      "fuerza": 0.775,
+      "direccion": 0.5225806451612903,
+      "whitelist": false
+    },
+    {
+      "origen": "Ag aviario",
+      "destino": "dolor toracico",
+      "fuerza": 0.765,
+      "direccion": 1.0,
+      "whitelist": false
+    },
+    {
+      "origen": "Ag aviario",
+      "destino": "hemoptisis",
+      "fuerza": 0.725,
+      "direccion": 1.0,
+      "whitelist": false
+    },
+    {
+      "origen": "Ag aviario",
+      "destino": "hipocratismo",
+      "fuerza": 0.7,
+      "direccion": 1.0,
+      "whitelist": false
+    },
+    {
+      "origen": "HumoL",
+      "destino": "Fuma",
+      "fuerza": 0.66,
+      "direccion": 0.6666666666666666,
+      "whitelist": false
+    },
+    {
+      "origen": "TratPrevio",
+      "destino": "hipocratismo",
+      "fuerza": 0.645,
+      "direccion": 1.0,
+      "whitelist": false
+    },
+    {
+      "origen": "hipocratismo",
+      "destino": "dolor toracico",
+      "fuerza": 0.625,
+      "direccion": 0.96,
+      "whitelist": false
+    },
+    {
+      "origen": "Ag aviario",
+      "destino": "Fuma",
+      "fuerza": 0.58,
+      "direccion": 0.9913793103448276,
+      "whitelist": false
+    },
+    {
+      "origen": "Ag aviario",
+      "destino": "tos",
+      "fuerza": 0.56,
+      "direccion": 1.0,
+      "whitelist": false
+    },
+    {
+      "origen": "Ag aviario",
+      "destino": "DerrameP",
+      "fuerza": 0.545,
+      "direccion": 1.0,
+      "whitelist": false
+    },
+    {
+      "origen": "BIOPSIA P",
+      "destino": "HRTC vidrio",
+      "fuerza": 0.545,
+      "direccion": 0.8348623853211009,
+      "whitelist": false
+    },
+    {
+      "origen": "BIOPSIA P",
+      "destino": "reticular basal",
+      "fuerza": 0.545,
+      "direccion": 0.7706422018348624,
+      "whitelist": false
+    },
+    {
+      "origen": "BIOPSIA P",
+      "destino": "bronquiectasias",
+      "fuerza": 0.535,
+      "direccion": 0.9439252336448598,
+      "whitelist": false
+    },
+    {
+      "origen": "enfisema",
+      "destino": "mosaico",
+      "fuerza": 0.5,
+      "direccion": 1.0,
+      "whitelist": false
+    }
+  ],
+  "bloque_1_informacion_mutua": {
+    "ranking_severidad": [
+      {
+        "variable": "DiagPrevio",
+        "nivel": 1,
+        "n_sev": 75,
+        "mi_sev_nats": 0.6607059326659308,
+        "mi_sev_bits": 0.9531971725430558,
+        "mi_sev_moda_nats": 0.6607059326659308,
+        "n_panal": 62,
+        "mi_panal_nats": 0.029308881690271377,
+        "mi_panal_bits": 0.04228377826855586,
+        "mi_panal_moda_nats": 0.029308881690271377
+      },
+      {
+        "variable": "TratPrevio",
+        "nivel": 1,
+        "n_sev": 69,
+        "mi_sev_nats": 0.47966649184232457,
+        "mi_sev_bits": 0.6920124690615281,
+        "mi_sev_moda_nats": 0.32519377569065816,
+        "n_panal": 58,
+        "mi_panal_nats": 0.06877370898369234,
+        "mi_panal_bits": 0.09921948889431369,
+        "mi_panal_moda_nats": 0.06333989953783817
+      },
+      {
+        "variable": "enfisema",
+        "nivel": 3,
+        "n_sev": 54,
+        "mi_sev_nats": 0.03834847748661904,
+        "mi_sev_bits": 0.05532515829558735,
+        "mi_sev_moda_nats": 0.02581339919653708,
+        "n_panal": 54,
+        "mi_panal_nats": 0.00022013292589462274,
+        "mi_panal_bits": 0.00031758468052454995,
+        "mi_panal_moda_nats": 0.0003245692767446934
+      },
+      {
+        "variable": "micronodulos",
+        "nivel": 3,
+        "n_sev": 61,
+        "mi_sev_nats": 0.03057200470593846,
+        "mi_sev_bits": 0.04410607957929147,
+        "mi_sev_moda_nats": 0.024542723587007514,
+        "n_panal": 61,
+        "mi_panal_nats": 0.013387300650303052,
+        "mi_panal_bits": 0.019313792259081808,
+        "mi_panal_moda_nats": 0.01448656920845763
+      },
+      {
+        "variable": "consolidacion",
+        "nivel": 3,
+        "n_sev": 59,
+        "mi_sev_nats": 0.029965894674997176,
+        "mi_sev_bits": 0.04323164764341942,
+        "mi_sev_moda_nats": 0.027294160741970677,
+        "n_panal": 58,
+        "mi_panal_nats": 0.005237650807978521,
+        "mi_panal_bits": 0.0075563328465786846,
+        "mi_panal_moda_nats": 0.005975988418215408
+      },
+      {
+        "variable": "Fuma",
+        "nivel": 1,
+        "n_sev": 75,
+        "mi_sev_nats": 0.028068936018515206,
+        "mi_sev_bits": 0.04049491479694149,
+        "mi_sev_moda_nats": 0.028068936018515206,
+        "n_panal": 62,
+        "mi_panal_nats": 0.00043398113603931865,
+        "mi_panal_bits": 0.0006261024328032837,
+        "mi_panal_moda_nats": 0.00043398113603931865
+      },
+      {
+        "variable": "sexo",
+        "nivel": 0,
+        "n_sev": 75,
+        "mi_sev_nats": 0.025410170196528192,
+        "mi_sev_bits": 0.03665912653067576,
+        "mi_sev_moda_nats": 0.025410170196528192,
+        "n_panal": 62,
+        "mi_panal_nats": 0.003416585154066981,
+        "mi_panal_bits": 0.004929090458547289,
+        "mi_panal_moda_nats": 0.003416585154066981
+      },
+      {
+        "variable": "hipocratismo",
+        "nivel": 2,
+        "n_sev": 67,
+        "mi_sev_nats": 0.02437832589689376,
+        "mi_sev_bits": 0.03517048987662362,
+        "mi_sev_moda_nats": 0.02047645007779575,
+        "n_panal": 57,
+        "mi_panal_nats": 0.0006087480486502428,
+        "mi_panal_bits": 0.0008782377909385388,
+        "mi_panal_moda_nats": 2.501279033395587e-06
+      },
+      {
+        "variable": "fiebre",
+        "nivel": 2,
+        "n_sev": 74,
+        "mi_sev_nats": 0.015783923113208004,
+        "mi_sev_bits": 0.022771387601197877,
+        "mi_sev_moda_nats": 0.016295929137893017,
+        "n_panal": 61,
+        "mi_panal_nats": 0.003287672657601659,
+        "mi_panal_bits": 0.004743109039188152,
+        "mi_panal_moda_nats": 0.0036703402845405797
+      },
+      {
+        "variable": "reticular basal",
+        "nivel": 3,
+        "n_sev": 60,
+        "mi_sev_nats": 0.01376693042296831,
+        "mi_sev_bits": 0.01986148224947978,
+        "mi_sev_moda_nats": 0.011861669546308823,
+        "n_panal": 60,
+        "mi_panal_nats": 0.0024100231106618797,
+        "mi_panal_bits": 0.0034769283901796874,
+        "mi_panal_moda_nats": 0.002425973339644949
+      },
+      {
+        "variable": "disnea",
+        "nivel": 2,
+        "n_sev": 75,
+        "mi_sev_nats": 0.013288809537678116,
+        "mi_sev_bits": 0.019171699619326178,
+        "mi_sev_moda_nats": 0.013288809537678116,
+        "n_panal": 62,
+        "mi_panal_nats": 0.0,
+        "mi_panal_bits": 0.0,
+        "mi_panal_moda_nats": 0.0
+      },
+      {
+        "variable": "bronquiectasias",
+        "nivel": 3,
+        "n_sev": 61,
+        "mi_sev_nats": 0.01114390193162429,
+        "mi_sev_bits": 0.016077252052907304,
+        "mi_sev_moda_nats": 0.007252609837809704,
+        "n_panal": 61,
+        "mi_panal_nats": 0.009279612741716181,
+        "mi_panal_bits": 0.013387651283843973,
+        "mi_panal_moda_nats": 0.006975617501826126
+      },
+      {
+        "variable": "HumoL",
+        "nivel": 1,
+        "n_sev": 73,
+        "mi_sev_nats": 0.01003747663745258,
+        "mi_sev_bits": 0.014481017767891666,
+        "mi_sev_moda_nats": 0.014506090678896633,
+        "n_panal": 61,
+        "mi_panal_nats": 0.01770321206390635,
+        "mi_panal_bits": 0.02554033625240336,
+        "mi_panal_moda_nats": 0.0137329980954492
+      },
+      {
+        "variable": "HRTC vidrio",
+        "nivel": 3,
+        "n_sev": 60,
+        "mi_sev_nats": 0.008802282261778621,
+        "mi_sev_bits": 0.012699008967572905,
+        "mi_sev_moda_nats": 0.007252609837809704,
+        "n_panal": 60,
+        "mi_panal_nats": 0.0038615396166777893,
+        "mi_panal_bits": 0.005571024055177316,
+        "mi_panal_moda_nats": 0.0013889188051724455
+      },
+      {
+        "variable": "aves",
+        "nivel": 1,
+        "n_sev": 75,
+        "mi_sev_nats": 0.006556245036223429,
+        "mi_sev_bits": 0.009458662200612424,
+        "mi_sev_moda_nats": 0.006556245036223429,
+        "n_panal": 62,
+        "mi_panal_nats": 0.006975617501826126,
+        "mi_panal_bits": 0.010063688777022812,
+        "mi_panal_moda_nats": 0.006975617501826126
+      },
+      {
+        "variable": "tos",
+        "nivel": 2,
+        "n_sev": 74,
+        "mi_sev_nats": 0.006480885060027718,
+        "mi_sev_bits": 0.00934994073667336,
+        "mi_sev_moda_nats": 0.0062847810165374066,
+        "n_panal": 61,
+        "mi_panal_nats": 0.012926247187821704,
+        "mi_panal_bits": 0.018648632715175282,
+        "mi_panal_moda_nats": 0.012982181539271873
+      },
+      {
+        "variable": "Ag aviario",
+        "nivel": 1,
+        "n_sev": 63,
+        "mi_sev_nats": 0.004444792460933572,
+        "mi_sev_bits": 0.0064124800411695165,
+        "mi_sev_moda_nats": 0.007676374190438678,
+        "n_panal": 55,
+        "mi_panal_nats": 0.058817141894210695,
+        "mi_panal_bits": 0.08485519893004026,
+        "mi_panal_moda_nats": 0.06191152796395938
+      },
+      {
+        "variable": "mosaico",
+        "nivel": 3,
+        "n_sev": 61,
+        "mi_sev_nats": 0.0025436590037488105,
+        "mi_sev_bits": 0.00366972423042097,
+        "mi_sev_moda_nats": 0.001816042299225773,
+        "n_panal": 61,
+        "mi_panal_nats": 0.008337533057109464,
+        "mi_panal_bits": 0.012028517594739623,
+        "mi_panal_moda_nats": 0.009201973677084418
+      },
+      {
+        "variable": "DerrameP",
+        "nivel": 3,
+        "n_sev": 63,
+        "mi_sev_nats": 0.0010669598915360456,
+        "mi_sev_bits": 0.0015392977443464794,
+        "mi_sev_moda_nats": 0.0006608648212592105,
+        "n_panal": 54,
+        "mi_panal_nats": 0.015289715705595126,
+        "mi_panal_bits": 0.022058397025064187,
+        "mi_panal_moda_nats": 0.012127906430027709
+      },
+      {
+        "variable": "hemoptisis",
+        "nivel": 2,
+        "n_sev": 74,
+        "mi_sev_nats": 0.0008478225028370201,
+        "mi_sev_bits": 0.001223149320397038,
+        "mi_sev_moda_nats": 0.0009094800747677587,
+        "n_panal": 61,
+        "mi_panal_nats": 0.010187399056448235,
+        "mi_panal_bits": 0.014697310098294773,
+        "mi_panal_moda_nats": 0.00979867499464565
+      },
+      {
+        "variable": "dolor toracico",
+        "nivel": 2,
+        "n_sev": 74,
+        "mi_sev_nats": 0.0002250070022713213,
+        "mi_sev_bits": 0.000324616486342127,
+        "mi_sev_moda_nats": 0.00012917886571683912,
+        "n_panal": 61,
+        "mi_panal_nats": 7.410752325734404e-05,
+        "mi_panal_bits": 0.00010691455629593377,
+        "mi_panal_moda_nats": 1.7631310654436794e-05
+      },
+      {
+        "variable": "BIOPSIA P",
+        "nivel": 3,
+        "n_sev": 61,
+        "mi_sev_nats": 0.00011748428302699176,
+        "mi_sev_bits": 0.00016949399250543645,
+        "mi_sev_moda_nats": 0.0016348967244614043,
+        "n_panal": 55,
+        "mi_panal_nats": 0.004256454485664751,
+        "mi_panal_bits": 0.00614076577823812,
+        "mi_panal_moda_nats": 0.003272087405445767
+      }
+    ],
+    "ranking_panal": [
+      {
+        "variable": "TratPrevio",
+        "nivel": 1,
+        "n_sev": 69,
+        "mi_sev_nats": 0.47966649184232457,
+        "mi_sev_bits": 0.6920124690615281,
+        "mi_sev_moda_nats": 0.32519377569065816,
+        "n_panal": 58,
+        "mi_panal_nats": 0.06877370898369234,
+        "mi_panal_bits": 0.09921948889431369,
+        "mi_panal_moda_nats": 0.06333989953783817
+      },
+      {
+        "variable": "Ag aviario",
+        "nivel": 1,
+        "n_sev": 63,
+        "mi_sev_nats": 0.004444792460933572,
+        "mi_sev_bits": 0.0064124800411695165,
+        "mi_sev_moda_nats": 0.007676374190438678,
+        "n_panal": 55,
+        "mi_panal_nats": 0.058817141894210695,
+        "mi_panal_bits": 0.08485519893004026,
+        "mi_panal_moda_nats": 0.06191152796395938
+      },
+      {
+        "variable": "DiagPrevio",
+        "nivel": 1,
+        "n_sev": 75,
+        "mi_sev_nats": 0.6607059326659308,
+        "mi_sev_bits": 0.9531971725430558,
+        "mi_sev_moda_nats": 0.6607059326659308,
+        "n_panal": 62,
+        "mi_panal_nats": 0.029308881690271377,
+        "mi_panal_bits": 0.04228377826855586,
+        "mi_panal_moda_nats": 0.029308881690271377
+      },
+      {
+        "variable": "HumoL",
+        "nivel": 1,
+        "n_sev": 73,
+        "mi_sev_nats": 0.01003747663745258,
+        "mi_sev_bits": 0.014481017767891666,
+        "mi_sev_moda_nats": 0.014506090678896633,
+        "n_panal": 61,
+        "mi_panal_nats": 0.01770321206390635,
+        "mi_panal_bits": 0.02554033625240336,
+        "mi_panal_moda_nats": 0.0137329980954492
+      },
+      {
+        "variable": "DerrameP",
+        "nivel": 3,
+        "n_sev": 63,
+        "mi_sev_nats": 0.0010669598915360456,
+        "mi_sev_bits": 0.0015392977443464794,
+        "mi_sev_moda_nats": 0.0006608648212592105,
+        "n_panal": 54,
+        "mi_panal_nats": 0.015289715705595126,
+        "mi_panal_bits": 0.022058397025064187,
+        "mi_panal_moda_nats": 0.012127906430027709
+      },
+      {
+        "variable": "micronodulos",
+        "nivel": 3,
+        "n_sev": 61,
+        "mi_sev_nats": 0.03057200470593846,
+        "mi_sev_bits": 0.04410607957929147,
+        "mi_sev_moda_nats": 0.024542723587007514,
+        "n_panal": 61,
+        "mi_panal_nats": 0.013387300650303052,
+        "mi_panal_bits": 0.019313792259081808,
+        "mi_panal_moda_nats": 0.01448656920845763
+      },
+      {
+        "variable": "tos",
+        "nivel": 2,
+        "n_sev": 74,
+        "mi_sev_nats": 0.006480885060027718,
+        "mi_sev_bits": 0.00934994073667336,
+        "mi_sev_moda_nats": 0.0062847810165374066,
+        "n_panal": 61,
+        "mi_panal_nats": 0.012926247187821704,
+        "mi_panal_bits": 0.018648632715175282,
+        "mi_panal_moda_nats": 0.012982181539271873
+      },
+      {
+        "variable": "hemoptisis",
+        "nivel": 2,
+        "n_sev": 74,
+        "mi_sev_nats": 0.0008478225028370201,
+        "mi_sev_bits": 0.001223149320397038,
+        "mi_sev_moda_nats": 0.0009094800747677587,
+        "n_panal": 61,
+        "mi_panal_nats": 0.010187399056448235,
+        "mi_panal_bits": 0.014697310098294773,
+        "mi_panal_moda_nats": 0.00979867499464565
+      },
+      {
+        "variable": "bronquiectasias",
+        "nivel": 3,
+        "n_sev": 61,
+        "mi_sev_nats": 0.01114390193162429,
+        "mi_sev_bits": 0.016077252052907304,
+        "mi_sev_moda_nats": 0.007252609837809704,
+        "n_panal": 61,
+        "mi_panal_nats": 0.009279612741716181,
+        "mi_panal_bits": 0.013387651283843973,
+        "mi_panal_moda_nats": 0.006975617501826126
+      },
+      {
+        "variable": "mosaico",
+        "nivel": 3,
+        "n_sev": 61,
+        "mi_sev_nats": 0.0025436590037488105,
+        "mi_sev_bits": 0.00366972423042097,
+        "mi_sev_moda_nats": 0.001816042299225773,
+        "n_panal": 61,
+        "mi_panal_nats": 0.008337533057109464,
+        "mi_panal_bits": 0.012028517594739623,
+        "mi_panal_moda_nats": 0.009201973677084418
+      },
+      {
+        "variable": "aves",
+        "nivel": 1,
+        "n_sev": 75,
+        "mi_sev_nats": 0.006556245036223429,
+        "mi_sev_bits": 0.009458662200612424,
+        "mi_sev_moda_nats": 0.006556245036223429,
+        "n_panal": 62,
+        "mi_panal_nats": 0.006975617501826126,
+        "mi_panal_bits": 0.010063688777022812,
+        "mi_panal_moda_nats": 0.006975617501826126
+      },
+      {
+        "variable": "consolidacion",
+        "nivel": 3,
+        "n_sev": 59,
+        "mi_sev_nats": 0.029965894674997176,
+        "mi_sev_bits": 0.04323164764341942,
+        "mi_sev_moda_nats": 0.027294160741970677,
+        "n_panal": 58,
+        "mi_panal_nats": 0.005237650807978521,
+        "mi_panal_bits": 0.0075563328465786846,
+        "mi_panal_moda_nats": 0.005975988418215408
+      },
+      {
+        "variable": "BIOPSIA P",
+        "nivel": 3,
+        "n_sev": 61,
+        "mi_sev_nats": 0.00011748428302699176,
+        "mi_sev_bits": 0.00016949399250543645,
+        "mi_sev_moda_nats": 0.0016348967244614043,
+        "n_panal": 55,
+        "mi_panal_nats": 0.004256454485664751,
+        "mi_panal_bits": 0.00614076577823812,
+        "mi_panal_moda_nats": 0.003272087405445767
+      },
+      {
+        "variable": "HRTC vidrio",
+        "nivel": 3,
+        "n_sev": 60,
+        "mi_sev_nats": 0.008802282261778621,
+        "mi_sev_bits": 0.012699008967572905,
+        "mi_sev_moda_nats": 0.007252609837809704,
+        "n_panal": 60,
+        "mi_panal_nats": 0.0038615396166777893,
+        "mi_panal_bits": 0.005571024055177316,
+        "mi_panal_moda_nats": 0.0013889188051724455
+      },
+      {
+        "variable": "sexo",
+        "nivel": 0,
+        "n_sev": 75,
+        "mi_sev_nats": 0.025410170196528192,
+        "mi_sev_bits": 0.03665912653067576,
+        "mi_sev_moda_nats": 0.025410170196528192,
+        "n_panal": 62,
+        "mi_panal_nats": 0.003416585154066981,
+        "mi_panal_bits": 0.004929090458547289,
+        "mi_panal_moda_nats": 0.003416585154066981
+      },
+      {
+        "variable": "fiebre",
+        "nivel": 2,
+        "n_sev": 74,
+        "mi_sev_nats": 0.015783923113208004,
+        "mi_sev_bits": 0.022771387601197877,
+        "mi_sev_moda_nats": 0.016295929137893017,
+        "n_panal": 61,
+        "mi_panal_nats": 0.003287672657601659,
+        "mi_panal_bits": 0.004743109039188152,
+        "mi_panal_moda_nats": 0.0036703402845405797
+      },
+      {
+        "variable": "reticular basal",
+        "nivel": 3,
+        "n_sev": 60,
+        "mi_sev_nats": 0.01376693042296831,
+        "mi_sev_bits": 0.01986148224947978,
+        "mi_sev_moda_nats": 0.011861669546308823,
+        "n_panal": 60,
+        "mi_panal_nats": 0.0024100231106618797,
+        "mi_panal_bits": 0.0034769283901796874,
+        "mi_panal_moda_nats": 0.002425973339644949
+      },
+      {
+        "variable": "hipocratismo",
+        "nivel": 2,
+        "n_sev": 67,
+        "mi_sev_nats": 0.02437832589689376,
+        "mi_sev_bits": 0.03517048987662362,
+        "mi_sev_moda_nats": 0.02047645007779575,
+        "n_panal": 57,
+        "mi_panal_nats": 0.0006087480486502428,
+        "mi_panal_bits": 0.0008782377909385388,
+        "mi_panal_moda_nats": 2.501279033395587e-06
+      },
+      {
+        "variable": "Fuma",
+        "nivel": 1,
+        "n_sev": 75,
+        "mi_sev_nats": 0.028068936018515206,
+        "mi_sev_bits": 0.04049491479694149,
+        "mi_sev_moda_nats": 0.028068936018515206,
+        "n_panal": 62,
+        "mi_panal_nats": 0.00043398113603931865,
+        "mi_panal_bits": 0.0006261024328032837,
+        "mi_panal_moda_nats": 0.00043398113603931865
+      },
+      {
+        "variable": "enfisema",
+        "nivel": 3,
+        "n_sev": 54,
+        "mi_sev_nats": 0.03834847748661904,
+        "mi_sev_bits": 0.05532515829558735,
+        "mi_sev_moda_nats": 0.02581339919653708,
+        "n_panal": 54,
+        "mi_panal_nats": 0.00022013292589462274,
+        "mi_panal_bits": 0.00031758468052454995,
+        "mi_panal_moda_nats": 0.0003245692767446934
+      },
+      {
+        "variable": "dolor toracico",
+        "nivel": 2,
+        "n_sev": 74,
+        "mi_sev_nats": 0.0002250070022713213,
+        "mi_sev_bits": 0.000324616486342127,
+        "mi_sev_moda_nats": 0.00012917886571683912,
+        "n_panal": 61,
+        "mi_panal_nats": 7.410752325734404e-05,
+        "mi_panal_bits": 0.00010691455629593377,
+        "mi_panal_moda_nats": 1.7631310654436794e-05
+      },
+      {
+        "variable": "disnea",
+        "nivel": 2,
+        "n_sev": 75,
+        "mi_sev_nats": 0.013288809537678116,
+        "mi_sev_bits": 0.019171699619326178,
+        "mi_sev_moda_nats": 0.013288809537678116,
+        "n_panal": 62,
+        "mi_panal_nats": 0.0,
+        "mi_panal_bits": 0.0,
+        "mi_panal_moda_nats": 0.0
+      }
+    ],
+    "cruce_panal_severidad": {
+      "n_validos": 62,
+      "nats": 0.026347258371941268,
+      "bits": 0.038011058994219894
+    }
+  },
+  "bloque_2_topologia": {
+    "nodos_conectados": 19,
+    "num_flechas": 23,
+    "raices_activas": [
+      "Ag aviario",
+      "enfisema"
+    ],
+    "aislados": [
+      "consolidacion",
+      "disnea",
+      "fiebre",
+      "micronodulos",
+      "sexo"
+    ],
+    "hubs_salida": [
+      {
+        "nodo": "Ag aviario",
+        "nivel": 1,
+        "in_degree": 0,
+        "out_degree": 9,
+        "hijos": [
+          "DerrameP",
+          "Fuma",
+          "HumoL",
+          "TratPrevio",
+          "aves",
+          "dolor toracico",
+          "hemoptisis",
+          "hipocratismo",
+          "tos"
+        ]
+      },
+      {
+        "nodo": "BIOPSIA P",
+        "nivel": 3,
+        "in_degree": 1,
+        "out_degree": 4,
+        "hijos": [
+          "DerrameP",
+          "HRTC vidrio",
+          "bronquiectasias",
+          "reticular basal"
+        ]
+      },
+      {
+        "nodo": "TratPrevio",
+        "nivel": 1,
+        "in_degree": 1,
+        "out_degree": 3,
+        "hijos": [
+          "DiagPrevio",
+          "aves",
+          "hipocratismo"
+        ]
+      },
+      {
+        "nodo": "enfisema",
+        "nivel": 3,
+        "in_degree": 0,
+        "out_degree": 2,
+        "hijos": [
+          "BIOPSIA P",
+          "mosaico"
+        ]
+      },
+      {
+        "nodo": "DiagPrevio",
+        "nivel": 1,
+        "in_degree": 1,
+        "out_degree": 1,
+        "hijos": [
+          "Grupo_Severidad"
+        ]
+      },
+      {
+        "nodo": "HumoL",
+        "nivel": 1,
+        "in_degree": 1,
+        "out_degree": 1,
+        "hijos": [
+          "Fuma"
+        ]
+      },
+      {
+        "nodo": "bronquiectasias",
+        "nivel": 3,
+        "in_degree": 1,
+        "out_degree": 1,
+        "hijos": [
+          "panal"
+        ]
+      },
+      {
+        "nodo": "hipocratismo",
+        "nivel": 2,
+        "in_degree": 2,
+        "out_degree": 1,
+        "hijos": [
+          "dolor toracico"
+        ]
+      },
+      {
+        "nodo": "reticular basal",
+        "nivel": 3,
+        "in_degree": 1,
+        "out_degree": 1,
+        "hijos": [
+          "panal"
+        ]
+      }
+    ]
+  },
+  "bloque_3_severidad_a_ciegas": {
+    "subexperimento_5A": {
+      "con_diagprevio_referencia": {
+        "roc_auc": 1.0,
+        "roc_auc_ic95": [
+          1.0,
+          1.0
+        ],
+        "metricas_050": {
+          "umbral": 0.5,
+          "matriz": {
+            "VP": 47,
+            "FP": 0,
+            "VN": 28,
+            "FN": 0
+          },
+          "exactitud": 1.0,
+          "sensibilidad": 1.0,
+          "especificidad": 1.0,
+          "precision": 1.0,
+          "f1": 1.0
+        }
+      },
+      "sin_diagprevio_con_tratprevio": {
+        "roc_auc": 0.9289513677811551,
+        "roc_auc_ic95": [
+          0.8646890343698854,
+          0.9840151026392961
+        ],
+        "metricas_050": {
+          "umbral": 0.5,
+          "matriz": {
+            "VP": 42,
+            "FP": 3,
+            "VN": 25,
+            "FN": 5
+          },
+          "exactitud": 0.8933333333333333,
+          "sensibilidad": 0.8936170212765957,
+          "especificidad": 0.8928571428571429,
+          "precision": 0.9333333333333333,
+          "f1": 0.9130434782608695
+        }
+      },
+      "conjunto_A_clinica_exposiciones": {
+        "roc_auc": 0.5026595744680851,
+        "roc_auc_ic95": [
+          0.3731590126463398,
+          0.6584474890610907
+        ],
+        "metricas_050": {
+          "umbral": 0.5,
+          "matriz": {
+            "VP": 36,
+            "FP": 22,
+            "VN": 6,
+            "FN": 11
+          },
+          "exactitud": 0.56,
+          "sensibilidad": 0.7659574468085106,
+          "especificidad": 0.21428571428571427,
+          "precision": 0.6206896551724138,
+          "f1": 0.6857142857142857
+        }
+      },
+      "conjunto_B_clinica_hrct": {
+        "roc_auc": 0.530015197568389,
+        "roc_auc_ic95": [
+          0.3925586510263929,
+          0.6750082296409788
+        ],
+        "metricas_050": {
+          "umbral": 0.5,
+          "matriz": {
+            "VP": 40,
+            "FP": 25,
+            "VN": 3,
+            "FN": 7
+          },
+          "exactitud": 0.5733333333333334,
+          "sensibilidad": 0.851063829787234,
+          "especificidad": 0.10714285714285714,
+          "precision": 0.6153846153846154,
+          "f1": 0.7142857142857143
+        }
+      },
+      "conjunto_AB_combinado": {
+        "roc_auc": 0.5026595744680851,
+        "roc_auc_ic95": [
+          0.3731590126463398,
+          0.6584474890610907
+        ],
+        "metricas_050": {
+          "umbral": 0.5,
+          "matriz": {
+            "VP": 36,
+            "FP": 22,
+            "VN": 6,
+            "FN": 11
+          },
+          "exactitud": 0.56,
+          "sensibilidad": 0.7659574468085106,
+          "especificidad": 0.21428571428571427,
+          "precision": 0.6206896551724138,
+          "f1": 0.6857142857142857
+        }
+      },
+      "sin_diagprevio_ni_tratprevio": {
+        "roc_auc": 0.510258358662614,
+        "roc_auc_ic95": [
+          0.37308951084325787,
+          0.661857871164475
+        ],
+        "metricas_050": {
+          "umbral": 0.5,
+          "matriz": {
+            "VP": 36,
+            "FP": 22,
+            "VN": 6,
+            "FN": 11
+          },
+          "exactitud": 0.56,
+          "sensibilidad": 0.7659574468085106,
+          "especificidad": 0.21428571428571427,
+          "precision": 0.6206896551724138,
+          "f1": 0.6857142857142857
+        }
+      }
+    },
+    "subexperimento_5B": {
+      "padres_global_aux": [
+        "enfisema"
+      ],
+      "padres_por_fold": [
+        [
+          "enfisema"
+        ],
+        [
+          "enfisema"
+        ],
+        [
+          "enfisema",
+          "sexo",
+          "tos"
+        ],
+        [
+          "enfisema"
+        ],
+        [
+          "Ag aviario",
+          "enfisema"
+        ]
+      ],
+      "metricas": {
+        "conjunto_A": {
+          "roc_auc": 0.4027355623100304,
+          "roc_auc_ic95": [
+            0.27424130434782606,
+            0.533829574130086
+          ],
+          "metricas_050": {
+            "umbral": 0.5,
+            "matriz": {
+              "VP": 42,
+              "FP": 27,
+              "VN": 1,
+              "FN": 5
+            },
+            "exactitud": 0.5733333333333334,
+            "sensibilidad": 0.8936170212765957,
+            "especificidad": 0.03571428571428571,
+            "precision": 0.6086956521739131,
+            "f1": 0.7241379310344828
+          }
+        },
+        "conjunto_B": {
+          "roc_auc": 0.4745440729483283,
+          "roc_auc_ic95": [
+            0.3357009863123993,
+            0.6021097959183673
+          ],
+          "metricas_050": {
+            "umbral": 0.5,
+            "matriz": {
+              "VP": 46,
+              "FP": 28,
+              "VN": 0,
+              "FN": 1
+            },
+            "exactitud": 0.6133333333333333,
+            "sensibilidad": 0.9787234042553191,
+            "especificidad": 0.0,
+            "precision": 0.6216216216216216,
+            "f1": 0.7603305785123967
+          }
+        },
+        "todas_clinicas_sin_admin": {
+          "roc_auc": 0.41869300911854096,
+          "roc_auc_ic95": [
+            0.293311320754717,
+            0.5535329368958402
+          ],
+          "metricas_050": {
+            "umbral": 0.5,
+            "matriz": {
+              "VP": 43,
+              "FP": 25,
+              "VN": 3,
+              "FN": 4
+            },
+            "exactitud": 0.6133333333333333,
+            "sensibilidad": 0.9148936170212766,
+            "especificidad": 0.10714285714285714,
+            "precision": 0.6323529411764706,
+            "f1": 0.7478260869565218
+          }
+        }
+      }
+    }
+  },
+  "bloque_4_evaluacion_panal": {
+    "n_evaluados": 62,
+    "positivos": 28,
+    "negativos": 34,
+    "prevalencia_base": 0.45161290322580644,
+    "brier_nulo": 0.2476586888657648,
+    "cv_10fold": {
+      "k_folds": 10,
+      "roc_auc": 0.44380252100840334,
+      "roc_auc_ic95": [
+        0.30800483722358724,
+        0.591966096783541
+      ],
+      "pr_auc": 0.4185018208092255,
+      "brier_score": 0.2559377869857565,
+      "cortes": {
+        "youden": {
+          "umbral": 0.4,
+          "matriz": {
+            "VP": 27,
+            "FP": 28,
+            "VN": 6,
+            "FN": 1
+          },
+          "exactitud": 0.532258064516129,
+          "sensibilidad": 0.9642857142857143,
+          "especificidad": 0.17647058823529413,
+          "precision": 0.4909090909090909,
+          "f1": 0.6506024096385542
+        },
+        "corte_050": {
+          "umbral": 0.5,
+          "matriz": {
+            "VP": 5,
+            "FP": 8,
+            "VN": 26,
+            "FN": 23
+          },
+          "exactitud": 0.5,
+          "sensibilidad": 0.17857142857142858,
+          "especificidad": 0.7647058823529411,
+          "precision": 0.38461538461538464,
+          "f1": 0.24390243902439024
+        },
+        "f1_optimo": {
+          "umbral": 0.4,
+          "matriz": {
+            "VP": 27,
+            "FP": 28,
+            "VN": 6,
+            "FN": 1
+          },
+          "exactitud": 0.532258064516129,
+          "sensibilidad": 0.9642857142857143,
+          "especificidad": 0.17647058823529413,
+          "precision": 0.4909090909090909,
+          "f1": 0.6506024096385542
+        }
+      }
+    },
+    "cv_5fold": {
+      "k_folds": 5,
+      "roc_auc": 0.4868697478991597,
+      "roc_auc_ic95": [
+        0.34426437762605044,
+        0.6281882197323373
+      ],
+      "pr_auc": 0.44161690843718493,
+      "brier_score": 0.2521463479879768,
+      "cortes": {
+        "youden": {
+          "umbral": 0.42857142857142855,
+          "matriz": {
+            "VP": 27,
+            "FP": 27,
+            "VN": 7,
+            "FN": 1
+          },
+          "exactitud": 0.5483870967741935,
+          "sensibilidad": 0.9642857142857143,
+          "especificidad": 0.20588235294117646,
+          "precision": 0.5,
+          "f1": 0.6585365853658537
+        },
+        "corte_050": {
+          "umbral": 0.5,
+          "matriz": {
+            "VP": 12,
+            "FP": 18,
+            "VN": 16,
+            "FN": 16
+          },
+          "exactitud": 0.45161290322580644,
+          "sensibilidad": 0.42857142857142855,
+          "especificidad": 0.47058823529411764,
+          "precision": 0.4,
+          "f1": 0.41379310344827586
+        },
+        "f1_optimo": {
+          "umbral": 0.42857142857142855,
+          "matriz": {
+            "VP": 27,
+            "FP": 27,
+            "VN": 7,
+            "FN": 1
+          },
+          "exactitud": 0.5483870967741935,
+          "sensibilidad": 0.9642857142857143,
+          "especificidad": 0.20588235294117646,
+          "precision": 0.5,
+          "f1": 0.6585365853658537
+        }
+      }
+    },
+    "insample": {
+      "roc_auc": 0.6039915966386555,
+      "pr_auc": 0.5246520431395659,
+      "brier_score": 0.23267857825291874
+    },
+    "estratos_cpt": [
+      {
+        "bronquiectasias": 1,
+        "reticular_basal": 1,
+        "n": 21,
+        "positivos": 10,
+        "tasa_empirica": 0.47619047619047616,
+        "prob_laplace": 0.4782608695652174
+      },
+      {
+        "bronquiectasias": 1,
+        "reticular_basal": 2,
+        "n": 6,
+        "positivos": 4,
+        "tasa_empirica": 0.6666666666666666,
+        "prob_laplace": 0.625
+      },
+      {
+        "bronquiectasias": 2,
+        "reticular_basal": 1,
+        "n": 26,
+        "positivos": 12,
+        "tasa_empirica": 0.46153846153846156,
+        "prob_laplace": 0.4642857142857143
+      },
+      {
+        "bronquiectasias": 2,
+        "reticular_basal": 2,
+        "n": 7,
+        "positivos": 1,
+        "tasa_empirica": 0.14285714285714285,
+        "prob_laplace": 0.2222222222222222
+      }
+    ]
+  },
+  "whatif": [
+    {
+      "escenario": "Marginal base (sin evidencia)",
+      "evidencia": {},
+      "p_panal_1": 0.45255348255067757,
+      "rr": 1.0
+    },
+    {
+      "escenario": "Bajo riesgo (Fuma=2, HumoL=2, aves=2, tos=2)",
+      "evidencia": {
+        "Fuma": 2,
+        "HumoL": 2,
+        "aves": 2,
+        "tos": 2
+      },
+      "p_panal_1": 0.45255348255067757,
+      "rr": 1.0
+    },
+    {
+      "escenario": "Exposición ambiental (Fuma=1, HumoL=1, Ag aviario=1)",
+      "evidencia": {
+        "Fuma": 1,
+        "HumoL": 1,
+        "Ag aviario": 1
+      },
+      "p_panal_1": 0.45255348255067757,
+      "rr": 1.0
+    },
+    {
+      "escenario": "Sintomático con reticulación (tos=1, reticular basal=1)",
+      "evidencia": {
+        "tos": 1,
+        "reticular basal": 1
+      },
+      "p_panal_1": 0.470035933792896,
+      "rr": 1.0386306854687848
+    },
+    {
+      "escenario": "Severidad avanzada (Fuma=1, bronquiectasias=1, BIOPSIA P=1)",
+      "evidencia": {
+        "Fuma": 1,
+        "bronquiectasias": 1,
+        "BIOPSIA P": 1
+      },
+      "p_panal_1": 0.5014302059496567,
+      "rr": 1.1080020931968098
+    },
+    {
+      "escenario": "Fibrosis establecida (reticular basal=1, bronquiectasias=1)",
+      "evidencia": {
+        "reticular basal": 1,
+        "bronquiectasias": 1
+      },
+      "p_panal_1": 0.4782608695652174,
+      "rr": 1.0568051910011786
+    },
+    {
+      "escenario": "Ausencia de daño HRCT (reticular basal=2, bronquiectasias=2)",
+      "evidencia": {
+        "reticular basal": 2,
+        "bronquiectasias": 2
+      },
+      "p_panal_1": 0.2222222222222222,
+      "rr": 0.49104079581872945
+    }
+  ],
+  "bloque_5_estabilidad": {
+    "n_pacientes": 75,
+    "n_variables": 24,
+    "celdas_vacias_preservadas": 180,
+    "grafo_aciclico": true,
+    "num_flechas": 23,
+    "max_indegree": 2,
+    "cpts_normalizadas": true
+  }
+}

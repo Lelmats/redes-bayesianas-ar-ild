@@ -19,17 +19,20 @@ tomografía.
 
 | Archivo | Qué es |
 |---|---|
-| `red_bayesiana.py` | El programa (todo está aquí) |
-| `DatosPacientesAR_B.xlsx` | Datos: 75 pacientes, 23 variables (1 = sí, 2 = no) |
+| `red_bayesiana.py` | Programa principal (consenso, inferencia, MI, topología, CV y auditoría a ciegas) |
+| `graficos.py` | Módulo de visualización (`red_final.png`, `arbol_relaciones.png` y árbol en consola) |
+| `DatosPacientesAR_B.xlsx` | Datos: 75 pacientes, 23 variables clínicas (1 = sí, 2 = no) + prefijo `D`/`ND` |
 | `repeticiones_bootstrap.json` | Las 200 repeticiones ya calculadas (para que corra rápido) |
-| `asociaciones.csv` | Asociación de cada par de columnas (análisis aparte, no lo genera el programa) |
-| `red_final.png` | Dibujo de la red final |
+| `red_final.png` | Grafo consenso agrupado por niveles temporales con `P(1)` y soporte bootstrap `S(%)` |
+| `arbol_relaciones.png` | Árbol jerárquico Padre → Hijo con tablas condicionales `P(1 | Padres)` |
+| `resultados_analisis.json` | Exportación estructurada de todas las métricas verificadas |
 
 ## Cómo usarlo
 
 ```
 pip install pandas openpyxl pgmpy networkx matplotlib scikit-learn
 python red_bayesiana.py
+python red_bayesiana.py --sin-interactivo
 ```
 
 - Tarda unos segundos porque usa `repeticiones_bootstrap.json`. Si se borra,
@@ -97,10 +100,10 @@ python red_bayesiana.py
    (Laplace) para que nada salga 0: P = (conteo + 1) / (total + opciones).
 6. **Preguntas a la red.** P(panal | lo que se sabe), con eliminación de
    variables (teorema de Bayes).
-7. **Validación cruzada.** 10 grupos estratificados: aprende con 9, predice el
-   que quedó fuera. Exactitud, sensibilidad, especificidad y AUC.
-8. **Dibujo.** Grafo con círculos por nivel; flechas más gruesas = más fuerza.
-9. **Preguntas propias** (opcional).
+7. **Validación cruzada, calibración y experimento a ciegas.** 10 grupos estratificados para `panal` (ROC-AUC, PR-AUC, Brier Score y cortes Youden/0.50/F1) y 5 grupos para `Grupo_Severidad` con pruebas a ciegas (5A sobre red fija y 5B re-aprendiendo sin `DiagPrevio`/`TratPrevio`), fijando `state_names` globales en cada fold.
+8. **Análisis de Información Mutua y topología.** Cálculo de MI por pares observados (`nats` y `bits`, comparando la distorsión por imputación de moda) más raíces activas, hubs y nodos aislados.
+9. **Dibujos y exportación.** Guarda `red_final.png` (contenedores por niveles temporales y flechas ortogonales con `P(1)` y `S(%)`), `arbol_relaciones.png` (árbol Padre → Hijo con `P(1 | Padres)`) y `resultados_analisis.json`.
+10. **Preguntas propias** (opcional).
 
 **Modelo:** red bayesiana discreta multiconectada (no es Naive Bayes: no está
 centrada en una sola variable).
@@ -155,14 +158,20 @@ revisados, 12 tienen p < 0.05 y solo 2 siguen significativos con la corrección
 | Ni reticular ni bronquiectasias | 22% |
 | Fuma, leña o aves | 45% (no cambia) |
 
-**Validación cruzada:**
+**Validación cruzada y auditoría estadística:**
 
-| Objetivo | AUC | Exactitud |
+| Objetivo / Escenario | ROC-AUC | Métrica clave |
 |---|---|---|
-| panal | 0.44 | 50% |
-| Grupo_Severidad | 1.00 | 100% (porque es copia de DiagPrevio) |
+| `panal` (CV 10-Fold, N = 62) | 0.444 [0.31–0.59] | Brier 0.256 (nulo 0.248) · PR-AUC 0.419 · Exact. 50% (corte 0.50) |
+| `panal` (en muestra, N = 62) | 0.604 | Brier 0.233 · PR-AUC 0.525 (caída en CV por inversión de rangos en celdas empatadas 10/21 vs 12/26) |
+| `Grupo_Severidad` con `DiagPrevio` | 1.000 | Exact. 100% (copia determinista de `DiagPrevio`, MI = 0.953 bits) |
+| `Grupo_Severidad` sin `DiagPrevio` (con `TratPrevio`) | 0.929 | Exact. 89.3% |
+| `Grupo_Severidad` a ciegas (5A: A / B / A+B) | 0.503 / 0.530 / 0.503 | Exact. 56.0% / 57.3% / 56.0% (`A+B ≡ A` por d-separación en `DerrameP`) |
+| `Grupo_Severidad` ablación (5B sin `Diag`/`TratPrevio`) | 0.403–0.475 | Todas clínicas: AUC 0.419 · Exact. 61.3% |
 
-AUC 0.5 = adivinar. **La red no predice panal.**
+AUC 0.5 = adivinar. **La red no predice panal**, y el AUC 1.000 de `Grupo_Severidad` proviene de fuga administrativa.
+
+- **Información Mutua (sin imputar NaN):** `DiagPrevio → Grupo_Severidad` = `0.953 bits`, `TratPrevio → Grupo_Severidad` = `0.692 bits` (imputar por moda la distorsiona en `−32.2%`), y el cruce `panal ↔ Grupo_Severidad` es apenas `0.038 bits`.
 
 ---
 
